@@ -1,0 +1,13 @@
+pyautogui
+opencv-python
+psutil
+python-dotenv
+screeninfo
+pywin32
+requests
+pandas
+xlrd
+openpyxl
+keyboard
+paramiko
+Pillow
