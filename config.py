@@ -21,7 +21,7 @@ class Config:
     VERSION = "1.1.4"
 
     # 프로그램 실행 경로 (홈 디렉토리 자동 확장)
-    PROGRAM_PATH = os.path.expanduser(os.getenv("PROGRAM_PATH"))
+    PROGRAM_PATH = os.path.expanduser(os.getenv("PROGRAM_PATH", "~/AppData/Local/Temp/esafe"))
     PROCESS_NAME = os.getenv("PROCESS_NAME")
     WINDOWN_TITLE = os.getenv("WINDOWN_TITLE")
 
